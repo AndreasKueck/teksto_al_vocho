@@ -9,7 +9,7 @@ Tiu chi GitHub-deponejo entenas [MacroDroid](https://www-macrodroid-com.translat
 
 ## Antaukondichoj
 
-Antau ol uzi la makroon, certigu, ke MacroDroid estas instalitaj kaj ghuste agordita.
+Antau ol uzi la makroon, certigu, ke MacroDroid estas instalita kaj ghuste agordita.
 
 Krome la uzanto bezonas validan OpenAI-API-shlosilon por la parolsintezo. Ghi funkcias per modelo `gpt-4o-mini-tts`.
 
